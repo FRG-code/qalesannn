@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+    <html lang="uz">
+    <head>
+        <meta charset="UTF-8">
+        <style>
+            * { margin: 0; padding: 0; box-sizing: border-box; font-family: sans-serif; }
+            header { background: #111; color: #fff; padding: 20px; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; }
+            nav a { color: #fff; text-decoration: none; margin-left: 20px; font-weight: bold; }
+            .hero { background: #007bff; color: #fff; padding: 80px 20px; text-align: center; }
+            .section { padding: 50px 20px; max-width: 1000px; margin: 0 auto; }
+            h2 { border-left: 5px solid #007bff; padding-left: 15px; margin-bottom: 30px; }
+            .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+            .card { background: #f4f4f4; padding: 20px; border-radius: 8px; border: 1px solid #ddd; }
+            .team-card { text-align: center; background: #fff; box-shadow: 0 2px 5px rgba(0,0,0,0.1); padding: 20px; border-radius: 10px; }
+            .team-card img { width: 100px; height: 100px; border-radius: 50%; background: #eee; margin-bottom: 10px; }
+            footer { background: #111; color: #777; text-align: center; padding: 20px; margin-top: 40px; }
+        </style>
+        <title>IT Kurslari</title>
+    </head>
+    <body>
+
+    <header>
+        <div style="font-size: 24px;">EDUNOVA</div>
+        <nav>
+            <a href="#courses">Asosiy Kurslar</a>
+            <a href="#team">Jamoa</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h1>IT Olamiga Xush Kelibsiz!</h1>
+        <p>Zamonaviy bilimlarni biz bilan o'rganing</p>
+    </div>
+
+    <div id="courses" class="section">
+        <h2>Asosiy Kurslar</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Python Backend</h3>
+                <p>Django yordamida murakkab tizimlar yaratishni o'rganing.</p>
+            </div>
+            <div class="card">
+                <h3>Frontend</h3>
+                <p>Zamonaviy interfeyslar: HTML, CSS, JavaScript va React.</p>
+            </div>
+            <div class="card">
+                <h3>Telegram Bot</h3>
+                <p>Aiogram yordamida professional botlar ishlab chiqish.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="team" class="section">
+        <h2>Bizning Jamoa</h2>
+        <div class="grid">
+            <div class="team-card">
+                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=1" alt="avatar">
+                <h3>Azizbek</h3>
+                <p>Senior Developer</p>
+            </div>
+            <div class="team-card">
+                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=2" alt="avatar">
+                <h3>Madina</h3>
+                <p>UI/UX Designer</p>
+            </div>
+            <div class="team-card">
+                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=3" alt="avatar">
+                <h3>Rustam</h3>
+                <p>DevOps Engineer</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 EduNova IT Jamoasi
+    </footer>
+
+    </body>
+    </html>
